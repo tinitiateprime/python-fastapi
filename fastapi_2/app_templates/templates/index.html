@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{ title }}</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; }
+    ul { line-height: 2; }
+    a { color: #007bff; }
+  </style>
+</head>
+<body>
+  <h1>{{ title }}</h1>
+  <p>Select an item to view its detail:</p>
+  <ul>
+    {% for item in items %}
+    <li><a href="/templates/item/{{ item }}">{{ item }}</a></li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
